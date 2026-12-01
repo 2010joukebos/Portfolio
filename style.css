@@ -190,3 +190,18 @@ h1 {
 strong {
     color: #167d83;
 }
+
+/* Footer */
+
+.site-footer {
+    background-color: #3d828f;
+    color: white;
+
+    padding: 25px;
+
+    text-align: center;
+}
+
+.site-footer a {
+    color: white;
+}

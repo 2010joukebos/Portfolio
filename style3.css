@@ -171,3 +171,19 @@ main {
     }
 
 }
+
+
+/* Footer */
+
+.site-footer {
+    background-color: #3d828f;
+    color: white;
+
+    padding: 25px;
+
+    text-align: center;
+}
+
+.site-footer a {
+    color: white;
+}
